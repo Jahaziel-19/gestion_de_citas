@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import './App.css';
 import Home from './pages/Home';
 import Citas from './pages/Citas';
 import CitaDetalle from './pages/CitaDetalle';
