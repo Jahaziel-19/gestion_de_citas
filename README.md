@@ -1,16 +1,23 @@
-# React + Vite
+# Plataforma de Gestión de Citas Médicas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Proyecto de taller para reforzar el uso de `react-router-dom` con rutas estáticas y dinámicas.
 
-Currently, two official plugins are available:
+## Rutas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `/` — Página de inicio.
+- `/citas` — Lista de citas médicas.
+- `/cita/:id` — Detalles de una cita específica.
+- `/*` — Página de error (404).
 
-## React Compiler
+## Ejecutar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+## Build
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm run build
+```
